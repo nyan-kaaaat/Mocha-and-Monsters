@@ -20,6 +20,7 @@ func _on_customer_spawner_timeout() -> void:
 		customer_instance = customer_list[random_customer].instantiate()
 		add_child(customer_instance)
 		add_to_group("customer")
+		$"SpeechBubble".visible = true
 		print("customer spawned")
 	else:
 		pass

@@ -37,4 +37,19 @@ expand_mode = 1
 [node name="CustomerSpawner" type="Timer" parent="." unique_id=2112519251]
 wait_time = 5.0
 
+[node name="SpeechBubble" type="Control" parent="." unique_id=865303045]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="SpeechBubble" unique_id=1645624685]
+layout_mode = 0
+offset_left = 354.0
+offset_top = 200.0
+offset_right = 468.0
+offset_bottom = 223.0
+text = "Speech Bubble"
+
 [connection signal="timeout" from="CustomerSpawner" to="." method="_on_customer_spawner_timeout"]

@@ -73,4 +73,4 @@ func _on_cup_size_largest_pressed() -> void:
 
 # manipulates the visibility of the order ticket
 func _on_ticket_order_button_pressed() -> void:
-	pass # Replace with function body.
+	$UI/TicketOrder.visible = !$UI/TicketOrder.visible

@@ -141,6 +141,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="TicketOrder" type="Control" parent="UI" unique_id=1255842492]
+visible = false
 z_index = 2
 anchors_preset = 0
 offset_right = 40.0
@@ -184,6 +185,7 @@ offset_right = 299.0
 offset_bottom = 79.51999
 
 [node name="PouringMechanic" type="Control" parent="UI" unique_id=640137389]
+visible = false
 z_index = 2
 anchors_preset = 0
 offset_right = 40.0
