@@ -3,7 +3,7 @@ class_name Order extends Food
 func _ready() -> void:
 	name.is_empty()
 	cup_size = null
-	ingridients = []
+	indgrediants = []
 	liquid_ml = 0
 
 ## sets the order's desired cup size
@@ -12,5 +12,9 @@ func setCup(cup) -> void:
 	print("cup added")
 
 ## adds ingredients to the ingredients list
-func addIngredient(ingreddient) -> void:
-	ingridients.append(ingreddient)
+func addIngredient(ingredient) -> void:
+	if indgrediants.size > 3:
+		print("cannot add more than 3 ingredients")
+	else:
+		indgrediants.append(ingredient)
+	

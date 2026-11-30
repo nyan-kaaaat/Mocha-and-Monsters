@@ -22,6 +22,7 @@ func spawnCup(cup) -> void:
 		print("cup spawned")
 	else:
 		print("order already exists")
+		print(order_instance)
 
 func spawnOrder() -> void:
 	order_instance = order.instantiate()
@@ -31,6 +32,10 @@ func spawnOrder() -> void:
 
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:
+	#if order_instance != null:
+		#order_instance.addIngredient("flower")
+		#print(order_instance.ingrediants)
+		#print("flower pressed")
 	print("flower pressed")
 
 
