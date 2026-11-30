@@ -39,6 +39,9 @@ expand_mode = 1
 [node name="CustomerSpawner" type="Timer" parent="." unique_id=2112519251]
 wait_time = 5.0
 
+[node name="CustomerDespawner" type="Timer" parent="." unique_id=241425032]
+wait_time = 3.0
+
 [node name="SpeechBubble" type="Control" parent="." unique_id=865303045]
 visible = false
 layout_mode = 3
@@ -82,3 +85,4 @@ texture = ExtResource("5_bawr7")
 expand_mode = 1
 
 [connection signal="timeout" from="CustomerSpawner" to="." method="_on_customer_spawner_timeout"]
+[connection signal="timeout" from="CustomerDespawner" to="." method="_on_customer_despawner_timeout"]

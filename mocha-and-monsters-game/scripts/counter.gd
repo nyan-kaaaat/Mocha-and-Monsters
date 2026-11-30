@@ -11,6 +11,13 @@ var customer_list = [medusa, kitty, dog]
 func _ready() -> void:
 	$CustomerSpawner.start()
 
+func _process(_delta: float) -> void:
+	# if the player gives the customer their food,
+	# show their reaction and then start the despawn timer
+	# for now the timer is only triggered after pressing enter
+	if Input.is_action_pressed("ui_accept"):
+		$CustomerDespawner.start()
+
 ## spawns a customer if the cafe is empty
 ## and adds them to a group of customers, can only have 1 at a time
 func _on_customer_spawner_timeout() -> void:
@@ -27,6 +34,11 @@ func _on_customer_spawner_timeout() -> void:
 		print("customer already exists")
 
 ## removes customer from the scene
-	#remove_child(customer_instance)
-	#remove_from_group("customer")
-	#print("customer removed")
+func _on_customer_despawner_timeout() -> void:
+	remove_child(customer_instance)
+	remove_from_group("customer")
+	$SpeechBubble.visible = false
+	$SpeechBubble/Happy.visible = false
+	$SpeechBubble/Sad.visible = false
+	print("customer removed")
+	$CustomerDespawner.stop()
