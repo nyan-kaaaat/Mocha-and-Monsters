@@ -12,6 +12,7 @@ var cup20oz = preload("res://scenes/cup_20_oz.tscn")
 
 func spawnCup(cup) -> void:
 	# Note: consider the case where the player switches the cup size of an order object
+	# 		maybe get rid of the cup scenes and just simply switch the order object's cup sprite
 	if get_tree().get_nodes_in_group("orders").is_empty():
 		spawnOrder()
 		var cup_instance = cup.instantiate()
