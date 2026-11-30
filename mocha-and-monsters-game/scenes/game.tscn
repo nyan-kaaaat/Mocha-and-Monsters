@@ -48,7 +48,6 @@ texture = ExtResource("2_bhx41")
 expand_mode = 1
 
 [node name="CoffeeMaker" type="Control" parent="." unique_id=579242603]
-z_index = 1
 layout_mode = 3
 anchors_preset = 0
 
