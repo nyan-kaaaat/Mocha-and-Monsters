@@ -13,7 +13,7 @@ func setCup(cup) -> void:
 
 ## adds ingredients to the ingredients list
 func addIngredient(ingredient) -> void:
-	if indgrediants.size > 3:
+	if indgrediants.size() > 3:
 		print("cannot add more than 3 ingredients")
 	else:
 		indgrediants.append(ingredient)

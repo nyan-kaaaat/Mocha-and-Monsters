@@ -1,6 +1,6 @@
 extends Node2D
 
-var order_instance
+var order_instance = Order.new()
 
 var order = preload("res://scenes/order.tscn")
 
@@ -22,7 +22,6 @@ func spawnCup(cup) -> void:
 		print("cup spawned")
 	else:
 		print("order already exists")
-		print(order_instance)
 
 func spawnOrder() -> void:
 	order_instance = order.instantiate()
@@ -32,11 +31,11 @@ func spawnOrder() -> void:
 
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:
-	#if order_instance != null:
-		#order_instance.addIngredient("flower")
-		#print(order_instance.ingrediants)
-		#print("flower pressed")
-	print("flower pressed")
+	if order_instance != null:
+		order_instance.addIngredient("flower")
+		print(order_instance.indgrediants)
+		print("flower pressed")
+	#print("flower pressed")
 
 
 func _on_syrup_button_bean_pressed() -> void:
