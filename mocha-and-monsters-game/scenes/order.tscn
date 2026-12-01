@@ -5,3 +5,5 @@
 [node name="Order" type="Node2D" unique_id=1987745681]
 script = ExtResource("1_80hm5")
 metadata/_custom_type_script = "uid://b07gn0dtghem5"
+
+[node name="CupTexture" type="Sprite2D" parent="." unique_id=109601415]

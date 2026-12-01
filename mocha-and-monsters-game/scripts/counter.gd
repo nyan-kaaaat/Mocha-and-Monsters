@@ -31,7 +31,7 @@ func _on_customer_spawner_timeout() -> void:
 		$SpeechBubble/Happy.visible = true
 		print("customer spawned")
 	else:
-		print("customer already exists")
+		pass
 
 ## removes customer from the scene
 func _on_customer_despawner_timeout() -> void:

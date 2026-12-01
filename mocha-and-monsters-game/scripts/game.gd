@@ -15,16 +15,14 @@ func spawnCup(cup) -> void:
 	# 		maybe get rid of the cup scenes and just simply switch the order object's cup sprite
 	if get_tree().get_nodes_in_group("orders").is_empty():
 		spawnOrder()
-		var cup_instance = cup.instantiate()
-		cup_instance.position = Vector2(471.0, 343.0)
-		add_child(cup_instance)
-		order_instance.setCup(cup_instance)
+		order_instance.setCup(cup)
 		print("cup spawned")
 	else:
 		print("order already exists")
 
 func spawnOrder() -> void:
 	order_instance = order.instantiate()
+	order_instance.position = Vector2(471.0, 343.0)
 	add_child(order_instance)
 	add_to_group("orders")
 	print("order spawned")
@@ -33,7 +31,6 @@ func spawnOrder() -> void:
 func _on_get_ingredient_pressed() -> void:
 	if order_instance != null:
 		order_instance.addIngredient("flower")
-		print(order_instance.indgrediants)
 		print("flower pressed")
 	#print("flower pressed")
 
