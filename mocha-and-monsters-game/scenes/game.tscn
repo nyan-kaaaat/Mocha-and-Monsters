@@ -46,8 +46,17 @@ expand_mode = 1
 layout_mode = 3
 anchors_preset = 0
 
+[node name="ExpressoMachine" type="TextureRect" parent="CoffeeMaker" unique_id=1976278824]
+z_index = -1
+layout_mode = 0
+offset_left = 423.0
+offset_top = 143.0
+offset_right = 756.0
+offset_bottom = 461.0
+texture = ExtResource("13_6yrg1")
+expand_mode = 1
+
 [node name="Cup4OzButton" type="Button" parent="CoffeeMaker" unique_id=500526207]
-z_as_relative = false
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -103,15 +112,6 @@ icon = ExtResource("6_1jx18")
 flat = true
 expand_icon = true
 
-[node name="ExpressoMachine" type="TextureRect" parent="CoffeeMaker" unique_id=1976278824]
-layout_mode = 0
-offset_left = 423.0
-offset_top = 143.0
-offset_right = 756.0
-offset_bottom = 461.0
-texture = ExtResource("13_6yrg1")
-expand_mode = 1
-
 [node name="UI" type="Control" parent="." unique_id=2143280397]
 layout_mode = 3
 anchors_preset = 0
@@ -134,6 +134,11 @@ offset_top = -284.44003
 offset_right = 300.0
 offset_bottom = 365.55997
 pivot_offset_ratio = Vector2(0.5, 0)
+
+[node name="RequiredCup" type="TextureRect" parent="UI/TicketOrder" unique_id=65776661]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
 [node name="Ingredient1" type="CheckBox" parent="UI/TicketOrder" unique_id=623214256]
 layout_mode = 1

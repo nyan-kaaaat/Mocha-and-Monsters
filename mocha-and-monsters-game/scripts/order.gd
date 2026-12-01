@@ -19,6 +19,7 @@ func setCup(cup_list_index: int) -> void:
 	$CupTexture.texture = cup_textures[cup_list_index]
 	$CupTexture.flip_v = true
 	$CupTexture.scale = Vector2(0.27, 0.27)
+	print(cup_textures[cup_list_index])
 
 ## adds ingredients to the ingredients list
 func addIngredient(ingredient) -> void:
