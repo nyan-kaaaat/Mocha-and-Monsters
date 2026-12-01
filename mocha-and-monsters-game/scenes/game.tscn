@@ -11,12 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://dgwy6y5vmsxuk" path="res://assets/coffeecups_large.png" id="5_0moje"]
 [ext_resource type="Texture2D" uid="uid://b2q4ccut1hv3g" path="res://assets/coffeebean.png" id="5_a0x3u"]
 [ext_resource type="Texture2D" uid="uid://b3p8qbn41xxdu" path="res://assets/coffeecups_largest.png" id="6_1jx18"]
-[ext_resource type="PackedScene" uid="uid://c7q0j183do25j" path="res://scenes/cup_4_oz.tscn" id="8_1uis1"]
-[ext_resource type="PackedScene" uid="uid://dqn30k8gxhw1" path="res://scenes/cup_8_oz.tscn" id="9_r5gwg"]
-[ext_resource type="PackedScene" uid="uid://cdihk8qdblm4j" path="res://scenes/cup_12_oz.tscn" id="10_jgv1u"]
-[ext_resource type="PackedScene" uid="uid://bugltn5wp5yjj" path="res://scenes/cup_16_oz.tscn" id="11_q1s1o"]
 [ext_resource type="Texture2D" uid="uid://crqaiakqdw0pu" path="res://assets/syrup_labels.png" id="12_2evmg"]
-[ext_resource type="PackedScene" uid="uid://def0ts504hm3" path="res://scenes/cup_20_oz.tscn" id="12_c0t26"]
 [ext_resource type="Texture2D" uid="uid://dc1molk3jm47f" path="res://assets/matcha.png" id="13_1uis1"]
 [ext_resource type="Texture2D" uid="uid://b51ycyk01pkes" path="res://assets/m&m-espresso-machine-coloured.png" id="13_6yrg1"]
 [ext_resource type="Texture2D" uid="uid://byj81dicwphic" path="res://assets/tea.png" id="14_mtqyb"]
@@ -107,22 +102,6 @@ offset_bottom = 223.0
 icon = ExtResource("6_1jx18")
 flat = true
 expand_icon = true
-
-[node name="Cup4Oz" parent="CoffeeMaker" unique_id=677470892 instance=ExtResource("8_1uis1")]
-visible = false
-position = Vector2(471, 343)
-
-[node name="Cup8Oz" parent="CoffeeMaker" unique_id=53636999 instance=ExtResource("9_r5gwg")]
-visible = false
-
-[node name="Cup12Oz" parent="CoffeeMaker" unique_id=816012366 instance=ExtResource("10_jgv1u")]
-visible = false
-
-[node name="Cup16Oz" parent="CoffeeMaker" unique_id=642594354 instance=ExtResource("11_q1s1o")]
-visible = false
-
-[node name="Cup20Oz" parent="CoffeeMaker" unique_id=1489143016 instance=ExtResource("12_c0t26")]
-visible = false
 
 [node name="ExpressoMachine" type="TextureRect" parent="CoffeeMaker" unique_id=1976278824]
 layout_mode = 0

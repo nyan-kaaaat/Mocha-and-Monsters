@@ -4,13 +4,7 @@ var order_instance = Order.new()
 
 var order = preload("res://scenes/order.tscn")
 
-var cup4oz = preload("res://scenes/cup_4_oz.tscn")
-var cup8oz = preload("res://scenes/cup_8_oz.tscn")
-var cup12oz = preload("res://scenes/cup_12_oz.tscn")
-var cup16oz = preload("res://scenes/cup_16_oz.tscn")
-var cup20oz = preload("res://scenes/cup_20_oz.tscn")
-
-func spawnCup(cup) -> void:
+func spawnCup(cup: int) -> void:
 	# Note: consider the case where the player switches the cup size of an order object
 	# 		maybe get rid of the cup scenes and just simply switch the order object's cup sprite
 	if get_tree().get_nodes_in_group("orders").is_empty():
@@ -18,11 +12,11 @@ func spawnCup(cup) -> void:
 		order_instance.setCup(cup)
 		print("cup spawned")
 	else:
-		print("order already exists")
+		order_instance.setCup(cup)
 
 func spawnOrder() -> void:
 	order_instance = order.instantiate()
-	order_instance.position = Vector2(471.0, 343.0)
+	order_instance.position = Vector2(602, 343.0)
 	add_child(order_instance)
 	add_to_group("orders")
 	print("order spawned")
@@ -55,23 +49,23 @@ func _on_green_tea_pressed() -> void:
 
 # coffe grinder buttons
 func _on_cup_size_pressed() -> void:
-	spawnCup(cup4oz)
+	spawnCup(0)
 	
 func _on_cup_size_small_pressed() -> void:
 	# create cup object and change this to reflect the new
 	# object later
-	spawnCup(cup8oz)
+	spawnCup(1)
 
 func _on_cup_size_medium_pressed() -> void:
-	spawnCup(cup12oz)
+	spawnCup(2)
 
 
 func _on_cup_size_large_pressed() -> void:
-	spawnCup(cup16oz)
+	spawnCup(3)
 
 
 func _on_cup_size_largest_pressed() -> void:
-	spawnCup(cup20oz)
+	spawnCup(4)
 
 # manipulates the visibility of the order ticket
 func _on_ticket_order_button_pressed() -> void:
