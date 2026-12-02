@@ -16,6 +16,7 @@ func _process(_delta: float) -> void:
 	# show their reaction and then start the despawn timer
 	# for now the timer is only triggered after pressing enter
 	if Input.is_action_pressed("ui_accept"):
+		#customer_instance.customer_opinion()
 		$CustomerDespawner.start()
 
 ## spawns a customer if the cafe is empty

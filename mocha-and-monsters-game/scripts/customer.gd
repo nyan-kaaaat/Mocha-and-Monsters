@@ -9,13 +9,13 @@ func give_order(order) -> void:
 
 ## if the given order matches what the customer wants, 
 ## return true
-func compare_order() -> bool:
-	if self.given_order != null:
+func compare_order(order: Order) -> bool:
+	if order != null:
 		return true
 	return false
 
 func customer_opinion() -> void:
-	if compare_order() == true:
+	if compare_order(self.given_order) == true:
 		$AnimatedSprite2D.play("happy")
 		print("customer happy :D")
 	else:
@@ -25,4 +25,4 @@ func customer_opinion() -> void:
 func _on_collision_shape_2d_child_entered_tree(node: Node) -> void:
 	if node.is_in_group("order"):
 		give_order(node)
-		compare_order()
+		compare_order(self.order)
