@@ -4,6 +4,10 @@ var order_instance = Order.new()
 
 var order = preload("res://scenes/order.tscn")
 
+func _process(delta: float) -> void:
+	if Input.is_action_pressed("ui_right"):
+		get_tree().change_scene_to_file("res://scenes/front_counter.tscn")
+
 func spawnCup(cup: int) -> void:
 	# Note: consider the case where the player switches the cup size of an order object
 	# 		maybe get rid of the cup scenes and just simply switch the order object's cup sprite
