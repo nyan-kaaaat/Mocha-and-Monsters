@@ -19,7 +19,7 @@ func _process(_delta: float) -> void:
 		#customer_instance.customer_opinion()
 		$CustomerDespawner.start()
 	elif Input.is_action_pressed("ui_left"):
-		get_tree().change_scene_to_file("res://scenes/game.tscn")
+		get_tree().change_scene_to_file("res://scenes/kitchen.tscn")
 
 ## spawns a customer if the cafe is empty
 ## and adds them to a group of customers, can only have 1 at a time
