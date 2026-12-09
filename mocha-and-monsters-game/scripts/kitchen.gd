@@ -4,7 +4,7 @@ var order_instance = Order.new()
 
 var order = preload("res://scenes/order.tscn")
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if Input.is_action_pressed("ui_right"):
 		get_tree().change_scene_to_file("res://scenes/front_counter.tscn")
 
