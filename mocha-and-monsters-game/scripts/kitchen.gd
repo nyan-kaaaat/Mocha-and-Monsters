@@ -13,6 +13,8 @@ func spawnCup(cup: int) -> void:
 		spawnOrder()
 		order_instance.setCup(cup)
 		print("cup spawned")
+	elif !order_instance.ingredients.is_empty():
+		print("error: cup is not empty, so cup size cannot be changed")
 	else:
 		order_instance.setCup(cup)
 
