@@ -3,6 +3,8 @@ extends Node2D
 var order_instance = Order.new()
 var order = preload("res://scenes/order.tscn")
 
+# Note: erase ticket order when customer leaves
+
 func spawnCup(cup: int) -> void:
 	if get_tree().get_nodes_in_group("orders").is_empty():
 		spawnOrder()
