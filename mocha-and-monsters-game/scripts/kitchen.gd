@@ -25,13 +25,26 @@ func spawnOrder() -> void:
 	add_to_group("orders")
 	print("order spawned")
 
+func createTicket(customer_order: Order) -> void:
+	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
+	var count = 0
+	
+	if customer_order.cup_size == "small":
+		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/coffeecups_small.png")
+	else:
+		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/coffeecups_large.png")
+	
+	for ingredient in customer_order.ingredients:
+		checklist[count].text = ingredient
+		count += 1
+	print("ticket made")
+
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:
 	if order_instance != null:
 		order_instance.addIngredient("flower")
 		print("flower pressed")
 	#print("flower pressed")
-
 
 func _on_syrup_button_bean_pressed() -> void:
 	print("bean pressed")

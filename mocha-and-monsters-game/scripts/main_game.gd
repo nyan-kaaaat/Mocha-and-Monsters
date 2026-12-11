@@ -21,3 +21,6 @@ func _process(_delta: float) -> void:
 	elif Input.is_action_pressed("ui_right"):
 		get_tree().current_scene.remove_child(kitchen_scene)
 		get_tree().current_scene.add_child(front_counter_scene)
+
+func createTicket(customer_order: Order) -> void:
+	kitchen_scene.createTicket(customer_order)

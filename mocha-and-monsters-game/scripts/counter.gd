@@ -28,6 +28,11 @@ func _on_customer_spawner_timeout() -> void:
 		customer_instance = customer_list[random_customer].instantiate()
 		add_child(customer_instance)
 		add_to_group("customer")
+		
+		# transfer the customer's desired order to the main game scene
+		# to create a order ticket for the kitchen
+		get_parent().createTicket(customer_instance.desired_order)
+		
 		$SpeechBubble.visible = true
 		$SpeechBubble/Happy.visible = true
 		print("customer spawned")
