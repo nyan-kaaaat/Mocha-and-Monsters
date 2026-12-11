@@ -5,17 +5,19 @@ var given_order = null
 
 func give_order(order) -> void:
 	# give customer order object
-	self.given_order = order
+	given_order = order
 
 ## if the given order matches what the customer wants, 
 ## return true
 func compare_order(order: Order) -> bool:
 	if order != null:
-		return true
+		if order.ingredients == desired_order.ingredients and order.cup_size == desired_order.cup_size:
+			return true
+		return false
 	return false
 
 func customer_opinion() -> void:
-	if compare_order(self.given_order) == true:
+	if compare_order(given_order) == true:
 		$AnimatedSprite2D.play("happy")
 		print("customer happy :D")
 	else:
