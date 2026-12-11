@@ -1,22 +1,25 @@
 class_name Order extends Food
 
-var cup8oz = preload("res://assets/coffeecups_small.png")
-var cup16oz = preload("res://assets/coffeecups_large.png")
+var small = preload("res://assets/coffeecups_small.png")
+var tall = preload("res://assets/coffeecups_large.png")
 
-var cup_textures = [cup8oz, cup16oz]
+var cup_textures = [small, tall]
 
 func _ready() -> void:
 	name.is_empty()
-	cup_size = null
+	cup_size = ""
 	ingredients = []
 	liquid_ml = 0
 
 ## sets the order's desired cup size
 func setCup(cup_list_index: int) -> void:
+	if cup_list_index == 0:
+		cup_size = "small"
+	else:
+		cup_size = "tall"
 	$CupTexture.texture = cup_textures[cup_list_index]
 	$CupTexture.flip_v = true
 	$CupTexture.scale = Vector2(0.27, 0.27)
-	print(cup_textures[cup_list_index])
 
 ## adds ingredients to the ingredients list
 func addIngredient(ingredient) -> void:
