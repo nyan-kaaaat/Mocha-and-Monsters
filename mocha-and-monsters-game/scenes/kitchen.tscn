@@ -3,11 +3,8 @@
 [ext_resource type="Script" uid="uid://b1jowy7a2u2p2" path="res://scripts/kitchen.gd" id="1_87bic"]
 [ext_resource type="Texture2D" uid="uid://fnxbmcfb76pq" path="res://assets/m&m-background-coloured.png" id="2_k1cyo"]
 [ext_resource type="Texture2D" uid="uid://b51ycyk01pkes" path="res://assets/m&m-espresso-machine-coloured.png" id="3_3fy06"]
-[ext_resource type="Texture2D" uid="uid://cs2lhrxfcdwpm" path="res://assets/coffeecups_smallest.png" id="4_e7cmp"]
 [ext_resource type="Texture2D" uid="uid://c07uar85xrw0o" path="res://assets/coffeecups_small.png" id="5_f125y"]
-[ext_resource type="Texture2D" uid="uid://c343dfhclg88u" path="res://assets/coffeecups_mid.png" id="6_n55t6"]
 [ext_resource type="Texture2D" uid="uid://dgwy6y5vmsxuk" path="res://assets/coffeecups_large.png" id="7_fr5pv"]
-[ext_resource type="Texture2D" uid="uid://b3p8qbn41xxdu" path="res://assets/coffeecups_largest.png" id="8_k0mf2"]
 [ext_resource type="Texture2D" uid="uid://dr6y02okbt6bq" path="res://assets/syrup bottle1.png" id="9_1gswy"]
 [ext_resource type="Texture2D" uid="uid://cbw47u3di53e3" path="res://assets/syrup bottle2.png" id="10_ls4fu"]
 [ext_resource type="Texture2D" uid="uid://836aixdkl3h5" path="res://assets/syrup bottle3.png" id="11_j1h31"]
@@ -50,21 +47,6 @@ offset_bottom = 461.0
 texture = ExtResource("3_3fy06")
 expand_mode = 1
 
-[node name="Cup4OzButton" type="Button" parent="CoffeeMaker" unique_id=500526207]
-layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = 444.0
-offset_top = 144.0
-offset_right = 500.0
-offset_bottom = 217.0
-grow_horizontal = 0
-size_flags_vertical = 0
-icon = ExtResource("4_e7cmp")
-flat = true
-expand_icon = true
-
 [node name="Cup8OzButton" type="Button" parent="CoffeeMaker" unique_id=1593990591]
 layout_mode = 0
 offset_left = 496.0
@@ -75,17 +57,6 @@ icon = ExtResource("5_f125y")
 flat = true
 expand_icon = true
 
-[node name="Cup12OzButton" type="Button" parent="CoffeeMaker" unique_id=13710041]
-layout_mode = 0
-offset_left = 544.0
-offset_top = 125.0
-offset_right = 595.0
-offset_bottom = 212.0
-size_flags_horizontal = 4
-icon = ExtResource("6_n55t6")
-flat = true
-expand_icon = true
-
 [node name="Cup16OzButton" type="Button" parent="CoffeeMaker" unique_id=280844436]
 layout_mode = 0
 offset_left = 602.0
@@ -93,16 +64,6 @@ offset_top = 106.0
 offset_right = 661.0
 offset_bottom = 222.0
 icon = ExtResource("7_fr5pv")
-flat = true
-expand_icon = true
-
-[node name="Cup20OzButtton" type="Button" parent="CoffeeMaker" unique_id=410544508]
-layout_mode = 0
-offset_left = 655.0
-offset_top = 92.0
-offset_right = 720.0
-offset_bottom = 223.0
-icon = ExtResource("8_k0mf2")
 flat = true
 expand_icon = true
 
@@ -280,11 +241,8 @@ script = ExtResource("17_5hhqf")
 
 [node name="Order" parent="Food" unique_id=103519613 instance=ExtResource("18_q21mm")]
 
-[connection signal="pressed" from="CoffeeMaker/Cup4OzButton" to="." method="_on_cup_size_pressed"]
 [connection signal="pressed" from="CoffeeMaker/Cup8OzButton" to="." method="_on_cup_size_small_pressed"]
-[connection signal="pressed" from="CoffeeMaker/Cup12OzButton" to="." method="_on_cup_size_medium_pressed"]
 [connection signal="pressed" from="CoffeeMaker/Cup16OzButton" to="." method="_on_cup_size_large_pressed"]
-[connection signal="pressed" from="CoffeeMaker/Cup20OzButtton" to="." method="_on_cup_size_largest_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/SyrupFlowerButton" to="." method="_on_get_ingredient_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/SyrupButtonBean" to="." method="_on_syrup_button_bean_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/SyrupButtonCube" to="." method="_on_syrup_button_cube_pressed"]

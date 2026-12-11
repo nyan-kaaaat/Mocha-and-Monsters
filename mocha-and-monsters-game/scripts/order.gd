@@ -1,12 +1,9 @@
 class_name Order extends Food
 
-var cup4oz = preload("res://assets/coffeecups_smallest.png")
 var cup8oz = preload("res://assets/coffeecups_small.png")
-var cup12oz = preload("res://assets/coffeecups_mid.png")
 var cup16oz = preload("res://assets/coffeecups_large.png")
-var cup20oz = preload("res://assets/coffeecups_largest.png")
 
-var cup_textures = [cup4oz, cup8oz, cup12oz, cup16oz, cup20oz]
+var cup_textures = [cup8oz, cup16oz]
 
 func _ready() -> void:
 	name.is_empty()

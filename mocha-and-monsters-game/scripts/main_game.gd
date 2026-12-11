@@ -3,6 +3,11 @@ extends Node2D
 var front_counter_scene = preload("res://scenes/front_counter.tscn").instantiate()
 var kitchen_scene = preload("res://scenes/kitchen.tscn").instantiate()
 
+# To do list for this scene
+# - transfer customer's desired order from front counter to kitchen ticket
+# - transfer order player created to the front counter
+# 	- spawn player to the front counter scene (maybe?)
+
 # player first spawns in the front counter scene
 func _ready() -> void:
 	get_tree().current_scene.add_child(front_counter_scene)

@@ -52,24 +52,13 @@ func _on_green_tea_pressed() -> void:
 	print("green tea pressed")
 
 # coffe grinder buttons
-func _on_cup_size_pressed() -> void:
-	spawnCup(0)
-	
 func _on_cup_size_small_pressed() -> void:
 	# create cup object and change this to reflect the new
 	# object later
-	spawnCup(1)
-
-func _on_cup_size_medium_pressed() -> void:
-	spawnCup(2)
-
+	spawnCup(0)
 
 func _on_cup_size_large_pressed() -> void:
-	spawnCup(3)
-
-
-func _on_cup_size_largest_pressed() -> void:
-	spawnCup(4)
+	spawnCup(1)
 
 # manipulates the visibility of the order ticket
 func _on_ticket_order_button_pressed() -> void:
