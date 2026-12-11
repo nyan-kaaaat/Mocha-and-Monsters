@@ -3,12 +3,7 @@ extends Node2D
 var order_instance = Order.new()
 var order = preload("res://scenes/order.tscn")
 
-func _process(_delta: float) -> void:
-	pass
-
 func spawnCup(cup: int) -> void:
-	# Note: consider the case where the player switches the cup size of an order object
-	# 		maybe get rid of the cup scenes and just simply switch the order object's cup sprite
 	if get_tree().get_nodes_in_group("orders").is_empty():
 		spawnOrder()
 		order_instance.setCup(cup)
@@ -24,6 +19,10 @@ func spawnOrder() -> void:
 	add_child(order_instance)
 	add_to_group("orders")
 	print("order spawned")
+
+func addIngredient(ingredient: String) -> void:
+	if order_instance != null:
+		order_instance.addIngredient(ingredient)
 
 func createTicket(customer_order: Order) -> void:
 	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
@@ -41,27 +40,30 @@ func createTicket(customer_order: Order) -> void:
 
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:
-	if order_instance != null:
-		order_instance.addIngredient("flower")
-		print("flower pressed")
-	#print("flower pressed")
+	addIngredient("flower")
+	print("flower pressed")
 
 func _on_syrup_button_bean_pressed() -> void:
 	print("bean pressed")
 
 func _on_syrup_button_cube_pressed() -> void:
+	addIngredient("cube")
 	print("cube pressed")
 
 func _on_coffee_beans_pressed() -> void:
+	addIngredient("coffee bean")
 	print("coffee beans pressed")
 
 func _on_matcha_pressed() -> void:
+	addIngredient("matcha")
 	print("matcha pressed")
 
 func _on_black_tea_pressed() -> void:
+	addIngredient("black tea")
 	print("black tea pressed")
 
 func _on_green_tea_pressed() -> void:
+	addIngredient("green tea")
 	print("green tea pressed")
 
 # coffe grinder buttons
