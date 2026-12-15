@@ -1,7 +1,7 @@
 class_name Customer extends Node2D
 
-var desired_order = null
-var given_order = null
+var desired_order = Order.new()
+var given_order = Order.new()
 
 func give_order(order) -> void:
 	# give customer order object
