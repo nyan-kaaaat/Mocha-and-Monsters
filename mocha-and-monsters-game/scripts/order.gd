@@ -32,6 +32,7 @@ func make_final_drink() -> void:
 	if ingredients == ["coffee bean"] and cup_size == "small":
 		$FinalDrinkSprite.texture = preload("res://assets/kitchen/coffee.png")
 	elif ingredients == ["matcha", "milk"] and cup_size == "small":
-		# change drink to cat matcha
-		pass
+		$FinalDrinkSprite.texture = preload("res://assets/kitchen/matcha.png")
+	elif ingredients == ["chocolate", "milk", "cube"] and cup_size == "tall":
+		$FinalDrinkSprite.texture = preload("res://assets/kitchen/chocolate-drink.png")
 		

@@ -65,7 +65,8 @@ func _on_get_ingredient_pressed() -> void:
 	check_list("flower")
 
 func _on_syrup_button_bean_pressed() -> void:
-	print("bean pressed")
+	addIngredient("bean")
+	check_list("bean")
 
 func _on_syrup_button_cube_pressed() -> void:
 	addIngredient("cube")
@@ -86,6 +87,10 @@ func _on_black_tea_pressed() -> void:
 func _on_green_tea_pressed() -> void:
 	addIngredient("green tea")
 	check_list("green tea")
+
+func _on_milk_pressed() -> void:
+	addIngredient("milk")
+	check_list("milk")
 
 # coffe grinder buttons
 func _on_cup_size_small_pressed() -> void:

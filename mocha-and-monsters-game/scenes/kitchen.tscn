@@ -133,6 +133,7 @@ expand_mode = 1
 flip_v = true
 
 [node name="Label" type="Label" parent="UI/TicketOrder" unique_id=2014357596]
+visible = false
 layout_mode = 0
 offset_left = 14.0
 offset_top = 598.0
@@ -247,6 +248,14 @@ scale = Vector2(0.27002296, 0.37092626)
 icon = ExtResource("16_8vv5g")
 flat = true
 
+[node name="Milk" type="Button" parent="Ingredient Cabinet" unique_id=1769781307]
+layout_mode = 0
+offset_left = 997.0
+offset_top = 504.0
+offset_right = 1115.0
+offset_bottom = 597.0
+flat = true
+
 [node name="TicketOrderButton" type="Button" parent="." unique_id=1163179758]
 offset_left = 330.0
 offset_top = 405.0
@@ -276,5 +285,6 @@ script = ExtResource("17_5hhqf")
 [connection signal="pressed" from="Ingredient Cabinet/Matcha" to="." method="_on_matcha_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/BlackTea" to="." method="_on_black_tea_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/GreenTea" to="." method="_on_green_tea_pressed"]
+[connection signal="pressed" from="Ingredient Cabinet/Milk" to="." method="_on_milk_pressed"]
 [connection signal="pressed" from="TicketOrderButton" to="." method="_on_ticket_order_button_pressed"]
 [connection signal="pressed" from="TrashButton" to="." method="_on_trash_button_pressed"]
