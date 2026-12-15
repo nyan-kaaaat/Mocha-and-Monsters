@@ -19,7 +19,7 @@ func compare_order(order) -> bool:
 	return false
 
 func customer_opinion() -> void:
-	if compare_order(given_order) == true:
+	if compare_order(given_order):
 		$AnimatedSprite2D.play("happy")
 		print("customer happy :D")
 	else:
