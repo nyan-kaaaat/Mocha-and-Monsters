@@ -3,7 +3,15 @@
 [ext_resource type="Script" uid="uid://bt42nlgrxv2hl" path="res://scripts/character_1.gd" id="1_0t6h8"]
 [ext_resource type="Texture2D" uid="uid://cwryj8vw2rwdk" path="res://assets/character-sprites/MnM-medusa-sprite.png" id="2_p0pq8"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_sbsjf"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_k411w"]
+atlas = ExtResource("2_p0pq8")
+region = Rect2(2000, 0, 1000, 2328)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e63mu"]
+atlas = ExtResource("2_p0pq8")
+region = Rect2(1000, 0, 1000, 2328)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_snuli"]
 atlas = ExtResource("2_p0pq8")
 region = Rect2(0, 0, 1000, 2328)
 
@@ -11,10 +19,26 @@ region = Rect2(0, 0, 1000, 2328)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_sbsjf")
+"texture": SubResource("AtlasTexture_k411w")
 }],
 "loop": true,
 "name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e63mu")
+}],
+"loop": true,
+"name": &"happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_snuli")
+}],
+"loop": true,
+"name": &"sad",
 "speed": 5.0
 }]
 

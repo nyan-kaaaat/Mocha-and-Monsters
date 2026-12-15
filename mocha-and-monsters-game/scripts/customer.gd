@@ -23,5 +23,5 @@ func customer_opinion() -> void:
 		$AnimatedSprite2D.play("happy")
 		print("customer happy :D")
 	else:
-		$AnimatedSprite2D.play("angry")
+		$AnimatedSprite2D.play("sad")
 		print("customer disappointed")
