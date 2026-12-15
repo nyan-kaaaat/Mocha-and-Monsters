@@ -246,6 +246,14 @@ offset_right = 434.0
 offset_bottom = 436.0
 text = "Order Ticket"
 
+[node name="TrashButton" type="Button" parent="." unique_id=763881912]
+offset_left = 104.0
+offset_top = 398.0
+offset_right = 156.0
+offset_bottom = 429.0
+size_flags_horizontal = 0
+text = "Trash"
+
 [node name="Food" type="Node2D" parent="." unique_id=1979279501]
 script = ExtResource("17_5hhqf")
 
@@ -261,3 +269,4 @@ script = ExtResource("17_5hhqf")
 [connection signal="pressed" from="Ingredient Cabinet/BlackTea" to="." method="_on_black_tea_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/GreenTea" to="." method="_on_green_tea_pressed"]
 [connection signal="pressed" from="TicketOrderButton" to="." method="_on_ticket_order_button_pressed"]
+[connection signal="pressed" from="TrashButton" to="." method="_on_trash_button_pressed"]

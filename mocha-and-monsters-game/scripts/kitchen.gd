@@ -1,6 +1,6 @@
 extends Node2D
 
-var order_instance = Order.new()
+var order_instance = null
 var order = preload("res://scenes/order.tscn")
 
 # Note: erase ticket order when customer leaves
@@ -25,6 +25,8 @@ func spawnOrder() -> void:
 func addIngredient(ingredient: String) -> void:
 	if order_instance != null:
 		order_instance.addIngredient(ingredient)
+	else:
+		print("no order created")
 
 func createTicket(customer_order: Order) -> void:
 	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
@@ -40,9 +42,18 @@ func createTicket(customer_order: Order) -> void:
 		count += 1
 	print("ticket made")
 
+## whenever an ingredient is added to the order, loop through
+## the checklist to see if it's what the customer wants
+func check_list(ingredient_string: String) -> void:
+	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
+	for checkbox in checklist:
+		if checkbox.text == ingredient_string:
+			checkbox.button_pressed = true
+
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:
 	addIngredient("flower")
+	check_list("flower")
 	print("flower pressed")
 
 func _on_syrup_button_bean_pressed() -> void:
@@ -50,22 +61,27 @@ func _on_syrup_button_bean_pressed() -> void:
 
 func _on_syrup_button_cube_pressed() -> void:
 	addIngredient("cube")
+	check_list("cube")
 	print("cube pressed")
 
 func _on_coffee_beans_pressed() -> void:
 	addIngredient("coffee bean")
+	check_list("coffee bean")
 	print("coffee beans pressed")
 
 func _on_matcha_pressed() -> void:
 	addIngredient("matcha")
+	check_list("matcha")
 	print("matcha pressed")
 
 func _on_black_tea_pressed() -> void:
 	addIngredient("black tea")
+	check_list("black tea")
 	print("black tea pressed")
 
 func _on_green_tea_pressed() -> void:
 	addIngredient("green tea")
+	check_list("green tea")
 	print("green tea pressed")
 
 # coffe grinder buttons
@@ -80,3 +96,11 @@ func _on_cup_size_large_pressed() -> void:
 # manipulates the visibility of the order ticket
 func _on_ticket_order_button_pressed() -> void:
 	$UI/TicketOrder.visible = !$UI/TicketOrder.visible
+
+
+func _on_trash_button_pressed() -> void:
+	if order_instance != null:
+		remove_child(order_instance)
+		remove_from_group("orders")
+		order_instance = null
+		print("order trashed")

@@ -7,9 +7,6 @@ var cup_textures = [small, tall]
 
 func _ready() -> void:
 	name.is_empty()
-	cup_size = ""
-	ingredients = []
-	liquid_ml = 0
 
 ## sets the order's desired cup size
 func setCup(cup_list_index: int) -> void:
@@ -23,7 +20,7 @@ func setCup(cup_list_index: int) -> void:
 
 ## adds ingredients to the ingredients list
 func addIngredient(ingredient) -> void:
-	if ingredients.size() > 3:
+	if ingredients.size() >= 3:
 		print("cannot add more than 3 ingredients")
 	else:
 		ingredients.append(ingredient)
