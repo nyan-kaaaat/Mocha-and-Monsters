@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fnxbmcfb76pq"
-path="res://.godot/imported/m&m-background-coloured.png-1d907e1fc071c683c570259ddb9e5837.ctex"
+uid="uid://cqt3s5lqba8m4"
+path="res://.godot/imported/MnM-kitchen-background.png-93107a402e19b14d423ce05d83a06af2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/m&m-background-coloured.png"
-dest_files=["res://.godot/imported/m&m-background-coloured.png-1d907e1fc071c683c570259ddb9e5837.ctex"]
+source_file="res://assets/kitchen/MnM-kitchen-background.png"
+dest_files=["res://.godot/imported/MnM-kitchen-background.png-93107a402e19b14d423ce05d83a06af2.ctex"]
 
 [params]
 

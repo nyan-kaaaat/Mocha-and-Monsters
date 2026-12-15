@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ci86k2o47mbg4"]
 
 [ext_resource type="Script" uid="uid://b1jowy7a2u2p2" path="res://scripts/kitchen.gd" id="1_87bic"]
-[ext_resource type="Texture2D" uid="uid://fnxbmcfb76pq" path="res://assets/m&m-background-coloured.png" id="2_k1cyo"]
+[ext_resource type="Texture2D" uid="uid://cqt3s5lqba8m4" path="res://assets/kitchen/MnM-kitchen-background.png" id="2_88wuv"]
 [ext_resource type="Texture2D" uid="uid://b51ycyk01pkes" path="res://assets/m&m-espresso-machine-coloured.png" id="3_3fy06"]
 [ext_resource type="Texture2D" uid="uid://c07uar85xrw0o" path="res://assets/coffeecups_small.png" id="5_f125y"]
 [ext_resource type="Texture2D" uid="uid://dgwy6y5vmsxuk" path="res://assets/coffeecups_large.png" id="7_fr5pv"]
@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://836aixdkl3h5" path="res://assets/syrup bottle3.png" id="11_j1h31"]
 [ext_resource type="Texture2D" uid="uid://b2q4ccut1hv3g" path="res://assets/coffeebean.png" id="12_mbcyj"]
 [ext_resource type="Texture2D" uid="uid://crqaiakqdw0pu" path="res://assets/syrup_labels.png" id="13_psp1i"]
+[ext_resource type="Texture2D" uid="uid://bd85yg3ea4al1" path="res://assets/kitchen/MnM-ticket-order-button.png" id="14_acu1m"]
 [ext_resource type="Texture2D" uid="uid://dc1molk3jm47f" path="res://assets/matcha.png" id="14_lxurs"]
 [ext_resource type="Texture2D" uid="uid://byj81dicwphic" path="res://assets/tea.png" id="15_7vcjq"]
 [ext_resource type="Texture2D" uid="uid://bcvg0omfc821y" path="res://assets/tea2.png" id="16_8vv5g"]
@@ -30,7 +31,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 0
-texture = ExtResource("2_k1cyo")
+texture = ExtResource("2_88wuv")
 expand_mode = 1
 
 [node name="CoffeeMaker" type="Control" parent="." unique_id=579242603]
@@ -250,26 +251,29 @@ flat = true
 
 [node name="Milk" type="Button" parent="Ingredient Cabinet" unique_id=1769781307]
 layout_mode = 0
-offset_left = 997.0
-offset_top = 504.0
-offset_right = 1115.0
-offset_bottom = 597.0
+offset_left = 919.0
+offset_top = 516.0
+offset_right = 1149.0
+offset_bottom = 644.0
 flat = true
 
 [node name="TicketOrderButton" type="Button" parent="." unique_id=1163179758]
-offset_left = 330.0
-offset_top = 405.0
-offset_right = 434.0
-offset_bottom = 436.0
-text = "Order Ticket"
+offset_left = 318.0
+offset_top = 337.0
+offset_right = 774.0
+offset_bottom = 844.0
+scale = Vector2(0.25240293, 0.23847854)
+icon = ExtResource("14_acu1m")
+flat = true
 
 [node name="TrashButton" type="Button" parent="." unique_id=763881912]
-offset_left = 104.0
-offset_top = 398.0
-offset_right = 156.0
-offset_bottom = 429.0
+offset_left = 22.0
+offset_top = 357.00003
+offset_right = 82.65851
+offset_bottom = 388.00003
+scale = Vector2(3.8741467, 3.6469052)
 size_flags_horizontal = 0
-text = "Trash"
+flat = true
 
 [node name="Food" type="Node2D" parent="." unique_id=1979279501]
 script = ExtResource("17_5hhqf")
