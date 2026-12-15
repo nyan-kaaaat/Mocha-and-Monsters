@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byj81dicwphic"
-path="res://.godot/imported/tea.png-ca30100d61ed30ab9ae9f272a335a9bf.ctex"
+uid="uid://dqr5nwhqss62l"
+path="res://.godot/imported/MnM-coffee-bean-button.png-c8b9421aadaa49faffbbf0efe21d4fa1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tea.png"
-dest_files=["res://.godot/imported/tea.png-ca30100d61ed30ab9ae9f272a335a9bf.ctex"]
+source_file="res://assets/kitchen/MnM-coffee-bean-button.png"
+dest_files=["res://.godot/imported/MnM-coffee-bean-button.png-c8b9421aadaa49faffbbf0efe21d4fa1.ctex"]
 
 [params]
 

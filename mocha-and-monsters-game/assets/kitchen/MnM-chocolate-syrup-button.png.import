@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcvg0omfc821y"
-path="res://.godot/imported/tea2.png-5c36b90138c6661ba75af8ed394e3c8f.ctex"
+uid="uid://cjccut5hdjbaq"
+path="res://.godot/imported/MnM-chocolate-syrup-button.png-bb653917a95c4c21bb59af8aa9e58081.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tea2.png"
-dest_files=["res://.godot/imported/tea2.png-5c36b90138c6661ba75af8ed394e3c8f.ctex"]
+source_file="res://assets/kitchen/MnM-chocolate-syrup-button.png"
+dest_files=["res://.godot/imported/MnM-chocolate-syrup-button.png-bb653917a95c4c21bb59af8aa9e58081.ctex"]
 
 [params]
 

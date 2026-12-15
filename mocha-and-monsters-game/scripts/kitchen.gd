@@ -73,21 +73,21 @@ func reset_checklist() -> void:
 		each.button_pressed = false
 
 # the buttons on the ingredients shelf node
-func _on_get_ingredient_pressed() -> void:
-	addIngredient("flower")
-	check_list("flower")
+func _on_caramel_syrup_button_pressed() -> void:
+	addIngredient("caramel")
+	check_list("caramel")
 
-func _on_syrup_button_bean_pressed() -> void:
-	addIngredient("bean")
-	check_list("bean")
+func _on_vanilla_syrup_button_pressed() -> void:
+	addIngredient("vanilla")
+	check_list("vanilla")
 
-func _on_syrup_button_cube_pressed() -> void:
-	addIngredient("cube")
-	check_list("cube")
+func _on_chocolate_syrup_button_pressed() -> void:
+	addIngredient("chocolate")
+	check_list("chocolate")
 
 func _on_coffee_beans_pressed() -> void:
-	addIngredient("coffee bean")
-	check_list("coffee bean")
+	addIngredient("coffee")
+	check_list("coffee")
 
 func _on_matcha_pressed() -> void:
 	addIngredient("matcha")
