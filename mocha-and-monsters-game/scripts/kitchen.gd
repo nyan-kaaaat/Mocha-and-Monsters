@@ -10,6 +10,8 @@ func _process(_delta: float) -> void:
 		order_instance.make_final_drink()
 	if Input.is_action_pressed("ui_accept"):
 		get_parent().transfer_order(order_instance)
+		
+		reset_checklist()
 		remove_child(order_instance)
 		remove_from_group("orders")
 		order_instance = null
@@ -58,9 +60,16 @@ func createTicket(customer_order: Order) -> void:
 func check_list(ingredient_string: String) -> void:
 	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
 	if order_instance != null:
-		for checkbox in checklist:
-			if checkbox.text == ingredient_string:
-				checkbox.button_pressed = true
+		if order_instance.ingredients_size() <= 3:
+			for checkbox in checklist:
+				if checkbox.text == ingredient_string:
+					checkbox.button_pressed = true
+
+func reset_checklist() -> void:
+	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
+	for each in checklist:
+		each.text = ""
+		each.button_pressed = false
 
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:

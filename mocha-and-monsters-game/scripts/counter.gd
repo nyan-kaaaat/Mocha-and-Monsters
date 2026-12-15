@@ -18,13 +18,21 @@ func _process(_delta: float) -> void:
 	# for now the timer is only triggered after pressing enter
 	if Input.is_action_pressed("ui_accept"):
 		customer_instance.customer_opinion()
+		if customer_instance.compare_order(order_instance):
+			$SpeechBubble/Happy.visible = true
+		else:
+			$SpeechBubble/Sad.visible = true
 		$CustomerDespawner.start()
 
 func give_customers_order(given_order) -> void:
 	# spawns the food onto the counter instead?
 	if customer_instance != null:
+		order_instance = given_order
 		if given_order != null:
-			order_instance = given_order
+			# spawns order player created
+			#order_instance.position = Vector2(602, 343.0)
+			#add_child(order_instance)
+			pass
 		customer_instance.give_order(given_order)
 		
 
@@ -43,7 +51,6 @@ func _on_customer_spawner_timeout() -> void:
 		get_parent().createTicket(customer_instance.desired_order)
 		
 		$SpeechBubble.visible = true
-		$SpeechBubble/Happy.visible = true
 		print("customer spawned")
 	else:
 		pass
