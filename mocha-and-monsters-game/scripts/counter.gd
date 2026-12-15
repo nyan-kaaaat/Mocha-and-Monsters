@@ -5,6 +5,7 @@ var kitty = preload("res://scenes/character-scenes/character_2.tscn")
 var dog = preload("res://scenes/character-scenes/character_3.tscn")
 
 var customer_instance
+var order_instance
 
 var customer_list = [medusa, kitty, dog]
 
@@ -16,13 +17,15 @@ func _process(_delta: float) -> void:
 	# show their reaction and then start the despawn timer
 	# for now the timer is only triggered after pressing enter
 	if Input.is_action_pressed("ui_accept"):
-		#customer_instance.customer_opinion()
+		customer_instance.customer_opinion()
 		$CustomerDespawner.start()
 
 func give_customers_order(given_order) -> void:
+	# spawns the food onto the counter instead?
 	if customer_instance != null:
+		if given_order != null:
+			order_instance = given_order
 		customer_instance.give_order(given_order)
-		customer_instance.customer_opinion()
 		
 
 ## spawns a customer if the cafe is empty

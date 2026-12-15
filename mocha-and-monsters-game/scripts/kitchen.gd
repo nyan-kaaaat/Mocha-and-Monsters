@@ -8,8 +8,11 @@ var order = preload("res://scenes/order.tscn")
 func _process(_delta: float) -> void:
 	if order_instance != null:
 		order_instance.make_final_drink()
-	elif Input.is_action_pressed("ui_accept"):
+	if Input.is_action_pressed("ui_accept"):
 		get_parent().transfer_order(order_instance)
+		remove_child(order_instance)
+		remove_from_group("orders")
+		order_instance = null
 
 func spawnCup(cup: int) -> void:
 	if get_tree().get_nodes_in_group("orders").is_empty():
