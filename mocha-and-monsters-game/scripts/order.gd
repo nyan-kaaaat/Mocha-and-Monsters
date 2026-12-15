@@ -27,4 +27,5 @@ func addIngredient(ingredient) -> void:
 		print("cannot add more than 3 ingredients")
 	else:
 		ingredients.append(ingredient)
+		print(ingredient + " added")
 	

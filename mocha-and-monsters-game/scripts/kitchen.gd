@@ -25,8 +25,8 @@ func spawnOrder() -> void:
 func addIngredient(ingredient: String) -> void:
 	if order_instance != null:
 		order_instance.addIngredient(ingredient)
-		if order_instance.ingredients_size() < 3:
-			$UI/TicketOrder/Label.text += ingredient + ", "
+		#if order_instance.ingredients_size() < 3:
+			#$UI/TicketOrder/Label.text += ingredient + ", "
 	else:
 		print("no order created")
 
@@ -56,7 +56,6 @@ func check_list(ingredient_string: String) -> void:
 func _on_get_ingredient_pressed() -> void:
 	addIngredient("flower")
 	check_list("flower")
-	print("flower pressed")
 
 func _on_syrup_button_bean_pressed() -> void:
 	print("bean pressed")
@@ -64,27 +63,22 @@ func _on_syrup_button_bean_pressed() -> void:
 func _on_syrup_button_cube_pressed() -> void:
 	addIngredient("cube")
 	check_list("cube")
-	print("cube pressed")
 
 func _on_coffee_beans_pressed() -> void:
 	addIngredient("coffee bean")
 	check_list("coffee bean")
-	print("coffee beans pressed")
 
 func _on_matcha_pressed() -> void:
 	addIngredient("matcha")
 	check_list("matcha")
-	print("matcha pressed")
 
 func _on_black_tea_pressed() -> void:
 	addIngredient("black tea")
 	check_list("black tea")
-	print("black tea pressed")
 
 func _on_green_tea_pressed() -> void:
 	addIngredient("green tea")
 	check_list("green tea")
-	print("green tea pressed")
 
 # coffe grinder buttons
 func _on_cup_size_small_pressed() -> void:
