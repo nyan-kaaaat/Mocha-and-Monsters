@@ -5,6 +5,10 @@ var order = preload("res://scenes/order.tscn")
 
 # Note: erase ticket order when customer leaves
 
+func _process(_delta: float) -> void:
+	if Input.is_action_pressed("ui_accept"):
+		get_parent().transfer_order(order_instance)
+
 func spawnCup(cup: int) -> void:
 	if get_tree().get_nodes_in_group("orders").is_empty():
 		spawnOrder()
@@ -48,9 +52,10 @@ func createTicket(customer_order: Order) -> void:
 ## the checklist to see if it's what the customer wants
 func check_list(ingredient_string: String) -> void:
 	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
-	for checkbox in checklist:
-		if checkbox.text == ingredient_string:
-			checkbox.button_pressed = true
+	if order_instance != null:
+		for checkbox in checklist:
+			if checkbox.text == ingredient_string:
+				checkbox.button_pressed = true
 
 # the buttons on the ingredients shelf node
 func _on_get_ingredient_pressed() -> void:

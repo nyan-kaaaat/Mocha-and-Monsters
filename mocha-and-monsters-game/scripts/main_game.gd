@@ -22,5 +22,8 @@ func _process(_delta: float) -> void:
 		get_tree().current_scene.remove_child(kitchen_scene)
 		get_tree().current_scene.add_child(front_counter_scene)
 
+func transfer_order(customer_order: Order) -> void:
+	pass
+
 func createTicket(customer_order: Order) -> void:
 	kitchen_scene.createTicket(customer_order)
