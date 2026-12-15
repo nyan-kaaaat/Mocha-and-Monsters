@@ -11,6 +11,8 @@ func give_order(order) -> void:
 ## return true
 func compare_order(order: Order) -> bool:
 	if order != null:
+		given_order.sort()
+		desired_order.sort()
 		if order.ingredients == desired_order.ingredients and order.cup_size == desired_order.cup_size:
 			return true
 		return false

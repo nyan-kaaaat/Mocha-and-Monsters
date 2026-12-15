@@ -29,10 +29,19 @@ func addIngredient(ingredient) -> void:
 		print(ingredient + " added")
 	
 func make_final_drink() -> void:
-	if ingredients == ["coffee bean"] and cup_size == "small":
+	var coffee_drink_recipe = ["coffee bean"]
+	var matcha_drink_recipe = ["matcha", "milk"]
+	var chocolate_drink_recipe = ["chocolate", "milk", "cube"]
+	
+	coffee_drink_recipe.sort()
+	matcha_drink_recipe.sort()
+	chocolate_drink_recipe.sort()
+	ingredients.sort()
+	
+	if ingredients == coffee_drink_recipe and cup_size == "small":
 		$FinalDrinkSprite.texture = preload("res://assets/kitchen/coffee.png")
-	elif ingredients == ["matcha", "milk"] and cup_size == "small":
+	elif ingredients == matcha_drink_recipe and cup_size == "small":
 		$FinalDrinkSprite.texture = preload("res://assets/kitchen/matcha.png")
-	elif ingredients == ["chocolate", "milk", "cube"] and cup_size == "tall":
+	elif ingredients == chocolate_drink_recipe and cup_size == "tall":
 		$FinalDrinkSprite.texture = preload("res://assets/kitchen/chocolate-drink.png")
 		

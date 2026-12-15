@@ -12,18 +12,25 @@ var kitchen_scene = preload("res://scenes/kitchen.tscn").instantiate()
 func _ready() -> void:
 	get_tree().current_scene.add_child(front_counter_scene)
 
+func move_to_kitchen() -> void:
+		get_tree().current_scene.remove_child(front_counter_scene)
+		get_tree().current_scene.add_child(kitchen_scene)
+
+func move_to_front_counter() -> void:
+		get_tree().current_scene.remove_child(kitchen_scene)
+		get_tree().current_scene.add_child(front_counter_scene)	
+
 func _process(_delta: float) -> void:
 	# player switches to the kitchen scene
 	if Input.is_action_pressed("ui_left"):
-		get_tree().current_scene.remove_child(front_counter_scene)
-		get_tree().current_scene.add_child(kitchen_scene)
+		move_to_kitchen()
 	# player switches to the front counter scene
 	elif Input.is_action_pressed("ui_right"):
-		get_tree().current_scene.remove_child(kitchen_scene)
-		get_tree().current_scene.add_child(front_counter_scene)
+		move_to_front_counter()
 
-func transfer_order(customer_order: Order) -> void:
-	pass
+func transfer_order(customer_order) -> void:
+	front_counter_scene.give_customers_order(customer_order)
+	move_to_front_counter()
 
 func createTicket(customer_order: Order) -> void:
 	kitchen_scene.createTicket(customer_order)

@@ -19,6 +19,12 @@ func _process(_delta: float) -> void:
 		#customer_instance.customer_opinion()
 		$CustomerDespawner.start()
 
+func give_customers_order(given_order) -> void:
+	if customer_instance != null:
+		customer_instance.give_order(given_order)
+		customer_instance.customer_opinion()
+		
+
 ## spawns a customer if the cafe is empty
 ## and adds them to a group of customers, can only have 1 at a time
 func _on_customer_spawner_timeout() -> void:
