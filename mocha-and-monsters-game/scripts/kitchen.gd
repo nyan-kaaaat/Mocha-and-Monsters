@@ -67,6 +67,7 @@ func check_list(ingredient_string: String) -> void:
 
 func reset_checklist() -> void:
 	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
+	$UI/TicketOrder/RequiredCup.texture = null
 	for each in checklist:
 		each.text = ""
 		each.button_pressed = false
