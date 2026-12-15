@@ -19,7 +19,6 @@ func setCup(cup_list_index: int) -> void:
 		cup_size = "tall"
 	$CupTexture.texture = cup_textures[cup_list_index]
 	$CupTexture.flip_v = true
-	$CupTexture.scale = Vector2(0.27, 0.27)
 
 ## adds ingredients to the ingredients list
 func addIngredient(ingredient) -> void:
@@ -29,3 +28,10 @@ func addIngredient(ingredient) -> void:
 		ingredients.append(ingredient)
 		print(ingredient + " added")
 	
+func make_final_drink() -> void:
+	if ingredients == ["coffee bean"] and cup_size == "small":
+		$FinalDrinkSprite.texture = preload("res://assets/kitchen/coffee.png")
+	elif ingredients == ["matcha", "milk"] and cup_size == "small":
+		# change drink to cat matcha
+		pass
+		

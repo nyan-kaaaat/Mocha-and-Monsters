@@ -74,6 +74,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="TicketOrder" type="Control" parent="UI" unique_id=1255842492]
+visible = false
 z_index = 2
 anchors_preset = 0
 offset_right = 40.0

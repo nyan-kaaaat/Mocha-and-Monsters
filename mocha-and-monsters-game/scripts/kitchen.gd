@@ -6,7 +6,9 @@ var order = preload("res://scenes/order.tscn")
 # Note: erase ticket order when customer leaves
 
 func _process(_delta: float) -> void:
-	if Input.is_action_pressed("ui_accept"):
+	if order_instance != null:
+		order_instance.make_final_drink()
+	elif Input.is_action_pressed("ui_accept"):
 		get_parent().transfer_order(order_instance)
 
 func spawnCup(cup: int) -> void:
