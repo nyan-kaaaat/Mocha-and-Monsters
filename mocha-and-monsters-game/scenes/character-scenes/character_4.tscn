@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bnng0loku4rdi"]
+
+[ext_resource type="Script" uid="uid://rd5e32nqci4e" path="res://scripts/character_4.gd" id="1_i6del"]
+[ext_resource type="Texture2D" uid="uid://bgwt2f2fhqq75" path="res://assets/character-sprites/MnM-vampire-default-sprite.png" id="2_40owu"]
+[ext_resource type="Texture2D" uid="uid://bac36p4nshx2g" path="res://assets/character-sprites/MnM-vampire-happy-sprite.png" id="3_jfy4w"]
+[ext_resource type="Texture2D" uid="uid://duw2b8tdiqvnr" path="res://assets/character-sprites/MnM-vampire-sad-sprite.png" id="4_hugbi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2r40m"]
+atlas = ExtResource("2_40owu")
+region = Rect2(0, 0, 1260, 2161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ga1pu"]
+atlas = ExtResource("3_jfy4w")
+region = Rect2(0, 0, 2492, 2328)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x47u8"]
+atlas = ExtResource("4_hugbi")
+region = Rect2(0, 0, 1269, 2091)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bodkq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2r40m")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ga1pu")
+}],
+"loop": true,
+"name": &"happy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x47u8")
+}],
+"loop": true,
+"name": &"sad",
+"speed": 5.0
+}]
+
+[node name="Character4" type="Node2D" unique_id=1644367380]
+position = Vector2(607, 346)
+scale = Vector2(0.26657793, 0.2791889)
+script = ExtResource("1_i6del")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=851221697]
+sprite_frames = SubResource("SpriteFrames_bodkq")

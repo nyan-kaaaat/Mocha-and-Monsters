@@ -3,6 +3,9 @@ class_name Customer extends Node2D
 var desired_order = Order.new()
 var given_order = Order.new()
 
+func _ready() -> void:
+	$AnimatedSprite2D.play("default")
+
 func give_order(order) -> void:
 	# give customer order object
 	given_order = order

@@ -3,11 +3,12 @@ extends Node2D
 var medusa = preload("res://scenes/character-scenes/character_1.tscn")
 var kitty = preload("res://scenes/character-scenes/character_2.tscn")
 var dog = preload("res://scenes/character-scenes/character_3.tscn")
+var vampire = preload("res://scenes/character-scenes/character_4.tscn")
 
 var customer_instance
 var order_instance
 
-var customer_list = [medusa, kitty, dog]
+var customer_list = [medusa, kitty, dog, vampire]
 
 func _ready() -> void:
 	$CustomerSpawner.start()
