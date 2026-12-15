@@ -93,14 +93,6 @@ func _on_matcha_pressed() -> void:
 	addIngredient("matcha")
 	check_list("matcha")
 
-func _on_black_tea_pressed() -> void:
-	addIngredient("black tea")
-	check_list("black tea")
-
-func _on_green_tea_pressed() -> void:
-	addIngredient("green tea")
-	check_list("green tea")
-
 func _on_milk_pressed() -> void:
 	addIngredient("milk")
 	check_list("milk")

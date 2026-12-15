@@ -2,18 +2,15 @@
 
 [ext_resource type="Script" uid="uid://b1jowy7a2u2p2" path="res://scripts/kitchen.gd" id="1_87bic"]
 [ext_resource type="Texture2D" uid="uid://cqt3s5lqba8m4" path="res://assets/kitchen/MnM-kitchen-background.png" id="2_88wuv"]
-[ext_resource type="Texture2D" uid="uid://b51ycyk01pkes" path="res://assets/m&m-espresso-machine-coloured.png" id="3_3fy06"]
+[ext_resource type="Texture2D" uid="uid://d1vhppbsparcq" path="res://assets/kitchen/MnM-expresso-machine.png" id="3_umms5"]
 [ext_resource type="Texture2D" uid="uid://c07uar85xrw0o" path="res://assets/coffeecups_small.png" id="5_f125y"]
 [ext_resource type="Texture2D" uid="uid://dgwy6y5vmsxuk" path="res://assets/coffeecups_large.png" id="7_fr5pv"]
 [ext_resource type="Texture2D" uid="uid://dr6y02okbt6bq" path="res://assets/syrup bottle1.png" id="9_1gswy"]
+[ext_resource type="Texture2D" uid="uid://bsxwrqqgwxoy3" path="res://assets/kitchen/MnM-matcha-button.png" id="10_ktc20"]
 [ext_resource type="Texture2D" uid="uid://cbw47u3di53e3" path="res://assets/syrup bottle2.png" id="10_ls4fu"]
 [ext_resource type="Texture2D" uid="uid://836aixdkl3h5" path="res://assets/syrup bottle3.png" id="11_j1h31"]
 [ext_resource type="Texture2D" uid="uid://b2q4ccut1hv3g" path="res://assets/coffeebean.png" id="12_mbcyj"]
-[ext_resource type="Texture2D" uid="uid://crqaiakqdw0pu" path="res://assets/syrup_labels.png" id="13_psp1i"]
 [ext_resource type="Texture2D" uid="uid://bd85yg3ea4al1" path="res://assets/kitchen/MnM-ticket-order-button.png" id="14_acu1m"]
-[ext_resource type="Texture2D" uid="uid://dc1molk3jm47f" path="res://assets/matcha.png" id="14_lxurs"]
-[ext_resource type="Texture2D" uid="uid://byj81dicwphic" path="res://assets/tea.png" id="15_7vcjq"]
-[ext_resource type="Texture2D" uid="uid://bcvg0omfc821y" path="res://assets/tea2.png" id="16_8vv5g"]
 [ext_resource type="Script" uid="uid://bki2ip3mc2awy" path="res://scripts/food.gd" id="17_5hhqf"]
 [ext_resource type="PackedScene" uid="uid://bu53t2ydphxy5" path="res://scenes/order.tscn" id="18_q21mm"]
 
@@ -45,7 +42,7 @@ offset_left = 423.0
 offset_top = 143.0
 offset_right = 756.0
 offset_bottom = 461.0
-texture = ExtResource("3_3fy06")
+texture = ExtResource("3_umms5")
 expand_mode = 1
 
 [node name="Cup8OzButton" type="Button" parent="CoffeeMaker" unique_id=1593990591]
@@ -209,16 +206,6 @@ icon = ExtResource("12_mbcyj")
 flat = true
 expand_icon = true
 
-[node name="SyrupLabels" type="TextureRect" parent="Ingredient Cabinet" unique_id=869611887]
-z_index = 1
-layout_mode = 0
-offset_left = 855.0
-offset_top = 332.00003
-offset_right = 1702.655
-offset_bottom = 517.3218
-scale = Vector2(0.26425844, 0.31836522)
-texture = ExtResource("13_psp1i")
-
 [node name="Matcha" type="Button" parent="Ingredient Cabinet" unique_id=984228112]
 layout_mode = 0
 offset_left = 770.00006
@@ -226,27 +213,7 @@ offset_top = 320.0
 offset_right = 1143.0
 offset_bottom = 600.0
 scale = Vector2(0.2747328, 0.30633235)
-icon = ExtResource("14_lxurs")
-flat = true
-
-[node name="BlackTea" type="Button" parent="Ingredient Cabinet" unique_id=840833471]
-layout_mode = 0
-offset_left = 880.00006
-offset_top = 217.0
-offset_right = 1116.0001
-offset_bottom = 453.0
-scale = Vector2(0.3220366, 0.33665913)
-icon = ExtResource("15_7vcjq")
-flat = true
-
-[node name="GreenTea" type="Button" parent="Ingredient Cabinet" unique_id=392305608]
-layout_mode = 0
-offset_left = 950.0
-offset_top = 219.0
-offset_right = 1458.0
-offset_bottom = 424.0
-scale = Vector2(0.27002296, 0.37092626)
-icon = ExtResource("16_8vv5g")
+icon = ExtResource("10_ktc20")
 flat = true
 
 [node name="Milk" type="Button" parent="Ingredient Cabinet" unique_id=1769781307]
@@ -287,8 +254,6 @@ script = ExtResource("17_5hhqf")
 [connection signal="pressed" from="Ingredient Cabinet/SyrupButtonCube" to="." method="_on_syrup_button_cube_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/CoffeeBeans" to="." method="_on_coffee_beans_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/Matcha" to="." method="_on_matcha_pressed"]
-[connection signal="pressed" from="Ingredient Cabinet/BlackTea" to="." method="_on_black_tea_pressed"]
-[connection signal="pressed" from="Ingredient Cabinet/GreenTea" to="." method="_on_green_tea_pressed"]
 [connection signal="pressed" from="Ingredient Cabinet/Milk" to="." method="_on_milk_pressed"]
 [connection signal="pressed" from="TicketOrderButton" to="." method="_on_ticket_order_button_pressed"]
 [connection signal="pressed" from="TrashButton" to="." method="_on_trash_button_pressed"]
