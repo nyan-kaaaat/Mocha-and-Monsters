@@ -25,6 +25,8 @@ func spawnOrder() -> void:
 func addIngredient(ingredient: String) -> void:
 	if order_instance != null:
 		order_instance.addIngredient(ingredient)
+		#if order_instance.ingredients.size() <= 3:
+			#$UI/TicketOrder/Label.text += ingredient + ", "
 	else:
 		print("no order created")
 
