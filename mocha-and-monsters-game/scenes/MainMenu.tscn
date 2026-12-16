@@ -50,7 +50,7 @@ Susie Lee (Artist)
 Katherine Nguyen (Programmer)
 
 Special Thanks to Rebekah Bumatay, Sohpia Kim,
-And "
+And Zel Yanez!!"
 
 [node name="StartButton" type="Button" parent="." unique_id=500297417]
 texture_filter = 1
