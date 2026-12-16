@@ -28,3 +28,6 @@ func customer_opinion() -> void:
 	else:
 		$AnimatedSprite2D.play("sad")
 		print("customer disappointed")
+
+func toggle_desired_order_visibility() -> void:
+	$DesiredOrder.visible = !$DesiredOrder.visible

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cmqnlbauqlw1m" path="res://scripts/counter.gd" id="1_0kkvl"]
 [ext_resource type="Texture2D" uid="uid://cwyj6p5dnojml" path="res://assets/front-counter/m&m-front-counter-desk.png" id="2_jeiy4"]
 [ext_resource type="Texture2D" uid="uid://dqtnah7kbg0hu" path="res://assets/front-counter/m&m-front-counter-background.png" id="3_uim2c"]
+[ext_resource type="Texture2D" uid="uid://bwyvgeq0gkpb8" path="res://assets/Speech Bubble.png" id="4_bawr7"]
 [ext_resource type="Texture2D" uid="uid://dpcq7abc06t01" path="res://assets/m&m-sad-sprite.png" id="4_j4xnl"]
 [ext_resource type="Texture2D" uid="uid://ebqpje67o3og" path="res://assets/m&m-happy-sprite.png" id="5_bawr7"]
 
@@ -48,13 +49,15 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Label" type="Label" parent="SpeechBubble" unique_id=1645624685]
+[node name="Label" type="TextureRect" parent="SpeechBubble" unique_id=1911787824]
+z_index = -1
 layout_mode = 0
-offset_left = 354.0
-offset_top = 200.0
-offset_right = 468.0
-offset_bottom = 223.0
-text = "Speech Bubble"
+offset_left = 695.0
+offset_top = 41.0
+offset_right = 956.0
+offset_bottom = 263.0
+texture = ExtResource("4_bawr7")
+expand_mode = 1
 
 [node name="Sad" type="TextureRect" parent="SpeechBubble" unique_id=2025191814]
 visible = false
@@ -62,10 +65,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_left = 10.342001
 anchor_right = 10.342001
-offset_left = -38.680054
-offset_top = 173.0
-offset_right = 172.31995
-offset_bottom = 411.0
+offset_left = 379.3199
+offset_top = 93.0
+offset_right = 657.61194
+offset_bottom = 389.2825
 scale = Vector2(0.36652145, 0.3442659)
 texture = ExtResource("4_j4xnl")
 
@@ -75,10 +78,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_left = 10.2630005
 anchor_right = 10.2630005
-offset_left = -35.52002
-offset_top = 173.0
-offset_right = 4.4799805
-offset_bottom = 213.0
+offset_left = 382.47998
+offset_top = 97.0
+offset_right = 443.29938
+offset_bottom = 154.26329
 scale = Vector2(1.7757492, 1.8510987)
 texture = ExtResource("5_bawr7")
 expand_mode = 1

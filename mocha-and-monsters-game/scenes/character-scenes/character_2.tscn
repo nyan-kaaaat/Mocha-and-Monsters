@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://brod16td8x6th" path="res://assets/character-sprites/MnM-kitty-sprite.png" id="1_3ar6c"]
 [ext_resource type="Script" uid="uid://bd62qe0dmp5pw" path="res://scripts/character_2.gd" id="2_q31dg"]
+[ext_resource type="Texture2D" uid="uid://ntewjgwmbjdw" path="res://assets/cat-order.png" id="3_cbdof"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sww3w"]
 atlas = ExtResource("1_3ar6c")
@@ -57,3 +58,11 @@ sprite_frames = SubResource("SpriteFrames_qouja")
 position = Vector2(-116.32922, 53.686157)
 shape = SubResource("RectangleShape2D_wljb1")
 script = ExtResource("2_q31dg")
+
+[node name="DesiredOrder" type="TextureRect" parent="." unique_id=509784261]
+visible = false
+offset_left = 417.92178
+offset_top = -999.5811
+offset_right = 914.92175
+offset_bottom = -483.58112
+texture = ExtResource("3_cbdof")

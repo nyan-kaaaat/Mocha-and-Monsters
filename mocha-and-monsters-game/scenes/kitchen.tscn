@@ -129,7 +129,6 @@ offset_top = -37.0
 offset_right = 185.0
 offset_bottom = 37.0
 expand_mode = 1
-flip_v = true
 
 [node name="Label" type="Label" parent="UI/TicketOrder" unique_id=2014357596]
 visible = false

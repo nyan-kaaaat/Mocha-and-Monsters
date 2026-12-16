@@ -28,7 +28,7 @@ func _process(_delta: float) -> void:
 	elif Input.is_action_pressed("ui_right"):
 		move_to_front_counter()
 
-func transfer_order(customer_order) -> void:
+func transfer_order(customer_order: Order) -> void:
 	front_counter_scene.give_customers_order(customer_order)
 	move_to_front_counter()
 

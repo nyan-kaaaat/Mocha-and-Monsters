@@ -8,7 +8,7 @@ var order = preload("res://scenes/order.tscn")
 func _process(_delta: float) -> void:
 	if order_instance != null:
 		order_instance.make_final_drink()
-	if Input.is_action_pressed("ui_accept"):
+	if Input.is_action_just_pressed("ui_accept"):
 		get_parent().transfer_order(order_instance)
 		
 		reset_checklist()
@@ -46,9 +46,9 @@ func createTicket(customer_order: Order) -> void:
 	var count = 0
 	
 	if customer_order.cup_size == "small":
-		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/coffeecups_small.png")
+		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/kitchen/MnM-small-cup-button.png")
 	else:
-		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/coffeecups_large.png")
+		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/kitchen/MnM-tall-cup-button.png")
 	
 	for ingredient in customer_order.ingredients:
 		checklist[count].text = ingredient
