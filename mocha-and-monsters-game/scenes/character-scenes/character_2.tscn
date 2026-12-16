@@ -4,13 +4,13 @@
 [ext_resource type="Script" uid="uid://bd62qe0dmp5pw" path="res://scripts/character_2.gd" id="2_q31dg"]
 [ext_resource type="Texture2D" uid="uid://ntewjgwmbjdw" path="res://assets/cat-order.png" id="3_cbdof"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_sww3w"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3d73"]
 atlas = ExtResource("1_3ar6c")
 region = Rect2(3200, 0, 1600, 2328)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_suyxu"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbdof"]
 atlas = ExtResource("1_3ar6c")
-region = Rect2(0, 0, 1600, 2328)
+region = Rect2(325, 0, 1400, 2328)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sgl2t"]
 atlas = ExtResource("1_3ar6c")
@@ -20,7 +20,7 @@ region = Rect2(1600, 0, 1600, 2328)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_sww3w")
+"texture": SubResource("AtlasTexture_e3d73")
 }],
 "loop": true,
 "name": &"default",
@@ -28,7 +28,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_suyxu")
+"texture": SubResource("AtlasTexture_cbdof")
 }],
 "loop": true,
 "name": &"happy",
@@ -52,6 +52,7 @@ scale = Vector2(0.33259794, 0.2791169)
 script = ExtResource("2_q31dg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1278798889]
+position = Vector2(-126.27878, -3.5827284)
 sprite_frames = SubResource("SpriteFrames_qouja")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=903178127]

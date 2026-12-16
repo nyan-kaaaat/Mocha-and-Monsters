@@ -33,6 +33,7 @@ texture = ExtResource("2_0ykhv")
 expand_mode = 1
 
 [node name="CreditsPanel" type="Panel" parent="." unique_id=2024113220]
+visible = false
 layout_mode = 0
 offset_left = 87.0
 offset_top = -328.0

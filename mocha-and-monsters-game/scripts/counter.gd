@@ -60,6 +60,7 @@ func _on_customer_spawner_timeout() -> void:
 func _on_customer_despawner_timeout() -> void:
 	remove_child(customer_instance)
 	remove_from_group("customer")
+	order_instance = null
 	$SpeechBubble.visible = false
 	$SpeechBubble/Happy.visible = false
 	$SpeechBubble/Sad.visible = false
