@@ -22,6 +22,8 @@ config/icon="res://icon.svg"
 [display]
 
 window/stretch/mode="canvas_items"
+mouse_cursor/custom_image="uid://ddl6enkmktj1x"
+mouse_cursor/custom_image_hotspot=Vector2(35, 15)
 
 [file_customization]
 
