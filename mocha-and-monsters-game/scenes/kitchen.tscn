@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://d1vhppbsparcq" path="res://assets/kitchen/MnM-expresso-machine.png" id="3_umms5"]
 [ext_resource type="Texture2D" uid="uid://coxgqcadhvg4m" path="res://assets/kitchen/MnM-small-cup-button.png" id="4_ktc20"]
 [ext_resource type="Texture2D" uid="uid://n8lpwsfnkmcx" path="res://assets/kitchen/MnM-tall-cup-button.png" id="5_bs8bs"]
+[ext_resource type="Script" uid="uid://ba8dogs34lwwy" path="res://scenes/ticket_order.gd" id="6_bs8bs"]
 [ext_resource type="Texture2D" uid="uid://dq411fg8bi7p" path="res://assets/kitchen/MnM-caramel-syrup-button.png" id="6_ktc20"]
 [ext_resource type="Texture2D" uid="uid://cfeppbqxgn0jh" path="res://assets/kitchen/MnM-vanilla-syrup-button.png" id="7_bs8bs"]
 [ext_resource type="Texture2D" uid="uid://cjccut5hdjbaq" path="res://assets/kitchen/MnM-chocolate-syrup-button.png" id="8_88wuv"]
@@ -81,6 +82,7 @@ z_index = 2
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+script = ExtResource("6_bs8bs")
 
 [node name="Panel" type="Panel" parent="UI/TicketOrder" unique_id=1506271421]
 layout_mode = 1

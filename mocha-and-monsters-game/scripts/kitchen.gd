@@ -11,7 +11,7 @@ func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("ui_accept"):
 		get_parent().transfer_order(order_instance)
 		
-		reset_checklist()
+		$UI/TicketOrder.reset_checklist()
 		remove_child(order_instance)
 		remove_from_group("orders")
 		order_instance = null
@@ -42,60 +42,32 @@ func addIngredient(ingredient: String) -> void:
 		print("no order created")
 
 func createTicket(customer_order: Order) -> void:
-	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
-	var count = 0
-	
-	if customer_order.cup_size == "small":
-		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/kitchen/MnM-small-cup-button.png")
-	else:
-		$UI/TicketOrder/RequiredCup.texture = preload("res://assets/kitchen/MnM-tall-cup-button.png")
-	
-	for ingredient in customer_order.ingredients:
-		checklist[count].text = ingredient
-		count += 1
-	print("ticket made")
-
-## whenever an ingredient is added to the order, loop through
-## the checklist to see if it's what the customer wants
-func check_list(ingredient_string: String) -> void:
-	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
-	if order_instance != null:
-		if order_instance.ingredients_size() <= 3:
-			for checkbox in checklist:
-				if checkbox.text == ingredient_string:
-					checkbox.button_pressed = true
-
-func reset_checklist() -> void:
-	var checklist = [$UI/TicketOrder/Ingredient1, $UI/TicketOrder/Ingredient2, $UI/TicketOrder/Ingredient3]
-	$UI/TicketOrder/RequiredCup.texture = null
-	for each in checklist:
-		each.text = ""
-		each.button_pressed = false
+	$UI/TicketOrder.createTicket(customer_order)
 
 # the buttons on the ingredients shelf node
 func _on_caramel_syrup_button_pressed() -> void:
 	addIngredient("caramel")
-	check_list("caramel")
+	$UI/TicketOrder.check_list("caramel", order_instance)
 
 func _on_vanilla_syrup_button_pressed() -> void:
 	addIngredient("vanilla")
-	check_list("vanilla")
+	$UI/TicketOrder.check_list("vanilla", order_instance)
 
 func _on_chocolate_syrup_button_pressed() -> void:
 	addIngredient("chocolate")
-	check_list("chocolate")
+	$UI/TicketOrder.check_list("chocolate", order_instance)
 
 func _on_coffee_beans_pressed() -> void:
 	addIngredient("coffee")
-	check_list("coffee")
+	$UI/TicketOrder.check_list("coffee", order_instance)
 
 func _on_matcha_pressed() -> void:
 	addIngredient("matcha")
-	check_list("matcha")
+	$UI/TicketOrder.check_list("matcha", order_instance)
 
 func _on_milk_pressed() -> void:
 	addIngredient("milk")
-	check_list("milk")
+	$UI/TicketOrder.check_list("milk", order_instance)
 
 # coffe grinder buttons
 func _on_cup_size_small_pressed() -> void:
