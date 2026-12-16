@@ -26,6 +26,7 @@ window/stretch/mode="canvas_items"
 [file_customization]
 
 folder_colors={
+"res://MnM-web-export/": "green",
 "res://assets/": "purple",
 "res://scenes/": "pink",
 "res://scripts/": "yellow"
