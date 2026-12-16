@@ -55,6 +55,7 @@ sprite_frames = SubResource("SpriteFrames_bodkq")
 
 [node name="DesiredOrder" type="TextureRect" parent="." unique_id=1621214560]
 visible = false
+z_index = 1
 offset_left = 656.4685
 offset_top = -834.5603
 offset_right = 1147.4685

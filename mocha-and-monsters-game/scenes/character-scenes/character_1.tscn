@@ -62,6 +62,7 @@ script = ExtResource("1_0t6h8")
 
 [node name="DesiredOrder" type="TextureRect" parent="." unique_id=1424629259]
 visible = false
+z_index = 1
 offset_left = 490.47974
 offset_top = -1006.5212
 offset_right = 976.47974

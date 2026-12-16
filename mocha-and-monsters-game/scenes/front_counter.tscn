@@ -43,7 +43,7 @@ wait_time = 3.0
 
 [node name="SpeechBubble" type="Control" parent="." unique_id=865303045]
 visible = false
-z_index = -1
+z_index = 2
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
