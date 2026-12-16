@@ -88,4 +88,5 @@ func _on_trash_button_pressed() -> void:
 		remove_child(order_instance)
 		remove_from_group("orders")
 		order_instance = null
+		$UI/TicketOrder.uncheck_checkboxes()
 		print("order trashed")

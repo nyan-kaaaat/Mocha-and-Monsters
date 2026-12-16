@@ -1,8 +1,7 @@
 extends Control
 
-var checklist = [$Ingredient1, $Ingredient2, $Ingredient3]
-
 func createTicket(customer_order: Order) -> void:
+	var checklist = [$Ingredient1, $Ingredient2, $Ingredient3]
 	var count = 0
 	if customer_order.cup_size == "small":
 		$RequiredCup.texture = preload("res://assets/kitchen/MnM-small-cup-button.png")
@@ -17,6 +16,7 @@ func createTicket(customer_order: Order) -> void:
 ## whenever an ingredient is added to the order, loop through
 ## the checklist to see if it's what the customer wants
 func check_list(ingredient_string: String, order: Order) -> void:
+	var checklist = [$Ingredient1, $Ingredient2, $Ingredient3]
 	if order != null:
 		for checkbox in checklist:
 			if checkbox.text == ingredient_string:
@@ -28,9 +28,11 @@ func reset_checklist() -> void:
 	uncheck_checkboxes()
 
 func reset_checkbox_texts():
+	var checklist = [$Ingredient1, $Ingredient2, $Ingredient3]
 	for box in checklist:
 		box.text = ""
 
 func uncheck_checkboxes():
+	var checklist = [$Ingredient1, $Ingredient2, $Ingredient3]
 	for box in checklist:
 		box.button_pressed = false
