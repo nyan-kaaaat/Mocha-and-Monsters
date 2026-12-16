@@ -5,6 +5,8 @@ var kitty = preload("res://scenes/character-scenes/character_2.tscn")
 var dog = preload("res://scenes/character-scenes/character_3.tscn")
 var vampire = preload("res://scenes/character-scenes/character_4.tscn")
 
+var order = preload("res://scenes/order.tscn")
+
 var customer_instance
 var order_instance = Order.new()
 
@@ -24,15 +26,21 @@ func _process(_delta: float) -> void:
 			$SpeechBubble/Happy.visible = true
 		else:
 			$SpeechBubble/Sad.visible = true
+		get_node("Foreground").remove_child(order_instance)	
 		$CustomerDespawner.start()
 
 func give_customers_order(given_order: Order) -> void:
 	# spawns the food onto the counter instead?
 	if customer_instance != null:
-		order_instance = given_order
-		# spawns order player created
-		#order_instance.position = Vector2(602, 343.0)
-		#add_child(order_instance)
+		order_instance = order.instantiate()
+		 # spawns order player created
+		order_instance.ingredients = given_order.ingredients
+		order_instance.cup_size = given_order.cup_size
+		order_instance.make_final_drink()
+		
+		order_instance.position = Vector2(602, 520)
+		order_instance.scale = Vector2(1.5, 1.5)
+		get_node("Foreground").add_child(order_instance)
 		customer_instance.give_order(given_order)
 		
 
