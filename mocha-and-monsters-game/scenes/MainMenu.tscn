@@ -5,6 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://cl20xhprln288" path="res://assets/start-menu/MnM-play-button.png" id="3_ow34m"]
 [ext_resource type="Texture2D" uid="uid://bxtqcoeth43or" path="res://assets/start-menu/MnM-credits-button.png" id="4_l72w3"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ow34m"]
+bg_color = Color(0.8117647, 0.5176471, 0.33333334, 0.7490196)
+
 [node name="MainMenuView" type="Control" unique_id=622126762]
 layout_mode = 3
 anchor_right = 1.0
@@ -30,12 +33,12 @@ texture = ExtResource("2_0ykhv")
 expand_mode = 1
 
 [node name="CreditsPanel" type="Panel" parent="." unique_id=2024113220]
-visible = false
 layout_mode = 0
 offset_left = 87.0
 offset_top = -328.0
 offset_right = 578.0
 offset_bottom = 327.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ow34m")
 
 [node name="Label" type="Label" parent="CreditsPanel" unique_id=524475660]
 layout_mode = 0

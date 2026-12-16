@@ -15,6 +15,9 @@
 [ext_resource type="Script" uid="uid://bki2ip3mc2awy" path="res://scripts/food.gd" id="17_5hhqf"]
 [ext_resource type="PackedScene" uid="uid://bu53t2ydphxy5" path="res://scenes/order.tscn" id="18_q21mm"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ktc20"]
+bg_color = Color(0.8117647, 0.5176471, 0.33333334, 0.69803923)
+
 [node name="Kitchen" type="Node2D" unique_id=498613444]
 script = ExtResource("1_87bic")
 
@@ -87,6 +90,7 @@ offset_top = -284.44003
 offset_right = 300.0
 offset_bottom = 365.55997
 pivot_offset_ratio = Vector2(0.5, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_ktc20")
 
 [node name="Ingredient1" type="CheckBox" parent="UI/TicketOrder" unique_id=623214256]
 layout_mode = 1
