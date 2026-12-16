@@ -4,3 +4,21 @@
 
 [node name="MainGame" type="Node2D" unique_id=1351659763]
 script = ExtResource("1_hat22")
+
+[node name="Control" type="CanvasLayer" parent="." unique_id=1418136092]
+
+[node name="KitchenButton" type="Button" parent="Control" unique_id=1774036117]
+offset_left = 46.0
+offset_top = 525.0
+offset_right = 239.0
+offset_bottom = 608.0
+theme_override_font_sizes/font_size = 25
+text = "Kitchen"
+
+[node name="FrontCounterButton" type="Button" parent="Control" unique_id=978857090]
+offset_left = 896.0
+offset_top = 518.0
+offset_right = 1089.0
+offset_bottom = 601.0
+theme_override_font_sizes/font_size = 25
+text = "Front Counter"
