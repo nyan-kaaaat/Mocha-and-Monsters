@@ -1,43 +1,85 @@
 [gd_scene format=3 uid="uid://dq6s70w0ol1ou"]
 
 [ext_resource type="Script" uid="uid://ejqf3i2du8qw" path="res://scripts/main_menu.gd" id="1_h501w"]
+[ext_resource type="Texture2D" uid="uid://ub0b3fgd5w44" path="res://assets/start-menu/MnM-starting-menu-background.png" id="2_0ykhv"]
+[ext_resource type="Texture2D" uid="uid://cl20xhprln288" path="res://assets/start-menu/MnM-play-button.png" id="3_ow34m"]
+[ext_resource type="Texture2D" uid="uid://bxtqcoeth43or" path="res://assets/start-menu/MnM-credits-button.png" id="4_l72w3"]
 
 [node name="MainMenuView" type="Control" unique_id=622126762]
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.98
+offset_left = 576.0
+offset_top = 324.0
+offset_right = -576.0
+offset_bottom = -311.04004
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_h501w")
 
-[node name="Start Button" type="Button" parent="." unique_id=500297417]
-texture_filter = 1
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -151.0
-offset_top = -57.0
-offset_right = 151.0
-offset_bottom = 57.0
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1994670051]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1404975414]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 50
-text = "Start"
+texture = ExtResource("2_0ykhv")
+expand_mode = 1
 
-[node name="Instruction Button" type="Button" parent="." unique_id=546828200]
+[node name="CreditsPanel" type="Panel" parent="." unique_id=2024113220]
+visible = false
 layout_mode = 0
-offset_left = -150.0
-offset_top = 85.0
-offset_right = 152.0
-offset_bottom = 198.0
-theme_override_font_sizes/font_size = 45
-text = "How to Play"
+offset_left = 87.0
+offset_top = -328.0
+offset_right = 578.0
+offset_bottom = 327.0
 
-[connection signal="pressed" from="Start Button" to="." method="_on_start_button_pressed"]
-[connection signal="pressed" from="Instruction Button" to="." method="_on_instruction_button_pressed"]
+[node name="Label" type="Label" parent="CreditsPanel" unique_id=524475660]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 12.0
+offset_right = 485.0
+offset_bottom = 652.0
+theme_override_font_sizes/font_size = 20
+text = "A game created by:
+
+Susie Lee (Artist)
+Katherine Nguyen (Programmer)
+
+Special Thanks to Rebekah Bumatay, Sohpia Kim,
+And "
+
+[node name="StartButton" type="Button" parent="." unique_id=500297417]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -410.99994
+offset_top = 72.99999
+offset_right = 577.00006
+offset_bottom = 396.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.26090875, 0.2795818)
+theme_override_font_sizes/font_size = 50
+icon = ExtResource("3_ow34m")
+flat = true
+
+[node name="CreditsButton" type="Button" parent="." unique_id=546828200]
+layout_mode = 0
+offset_left = -442.0
+offset_top = 162.0
+offset_right = 320.0
+offset_bottom = 396.0
+scale = Vector2(0.43602523, 0.43537503)
+theme_override_font_sizes/font_size = 45
+icon = ExtResource("4_l72w3")
+flat = true
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="CreditsButton" to="." method="_on_credits_button_pressed"]
