@@ -2,6 +2,24 @@
 
 [ext_resource type="Script" uid="uid://d08vwituu4pts" path="res://scripts/main_game.gd" id="1_hat22"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hat22"]
+bg_color = Color(0.8745098, 0.30588236, 0.2784314, 0.7137255)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7fyak"]
+bg_color = Color(0.54901963, 0.2509804, 0.1882353, 0.76862746)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p73vr"]
+bg_color = Color(0.7529412, 0.18039216, 0.2627451, 0.88235295)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xej52"]
+bg_color = Color(0.8745098, 0.30588236, 0.2784314, 0.7137255)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t4bxf"]
+bg_color = Color(0.54901963, 0.2509804, 0.1882353, 0.76862746)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x628s"]
+bg_color = Color(0.7529412, 0.18039216, 0.2627451, 0.88235295)
+
 [node name="MainGame" type="Node2D" unique_id=1351659763]
 script = ExtResource("1_hat22")
 
@@ -14,6 +32,9 @@ offset_top = 525.0
 offset_right = 239.0
 offset_bottom = 608.0
 theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_hat22")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7fyak")
+theme_override_styles/hover = SubResource("StyleBoxFlat_p73vr")
 text = "Kitchen"
 
 [node name="FrontCounterButton" type="Button" parent="Control" unique_id=978857090]
@@ -22,4 +43,10 @@ offset_top = 518.0
 offset_right = 1089.0
 offset_bottom = 601.0
 theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_xej52")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_t4bxf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_x628s")
 text = "Front Counter"
+
+[connection signal="pressed" from="Control/KitchenButton" to="." method="_on_kitchen_button_pressed"]
+[connection signal="pressed" from="Control/FrontCounterButton" to="." method="_on_front_counter_button_pressed"]

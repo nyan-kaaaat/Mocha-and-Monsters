@@ -90,3 +90,11 @@ func _on_trash_button_pressed() -> void:
 		order_instance = null
 		$UI/TicketOrder.uncheck_checkboxes()
 		print("order trashed")
+
+func _on_submit_order_button_pressed() -> void:
+		get_parent().transfer_order(order_instance)
+		
+		$UI/TicketOrder.reset_checklist()
+		remove_child(order_instance)
+		remove_from_group("orders")
+		order_instance = null

@@ -74,3 +74,13 @@ func _on_customer_despawner_timeout() -> void:
 	$SpeechBubble/Sad.visible = false
 	print("customer removed")
 	$CustomerDespawner.stop()
+
+func _on_submit_order_button_pressed() -> void:
+		customer_instance.customer_opinion()
+		customer_instance.toggle_desired_order_visibility()
+		if customer_instance.compare_order(order_instance):
+			$SpeechBubble/Happy.visible = true
+		else:
+			$SpeechBubble/Sad.visible = true
+		get_node("Foreground").remove_child(order_instance)	
+		$CustomerDespawner.start()

@@ -34,3 +34,10 @@ func transfer_order(customer_order: Order) -> void:
 
 func createTicket(customer_order: Order) -> void:
 	kitchen_scene.createTicket(customer_order)
+
+
+func _on_kitchen_button_pressed() -> void:
+	move_to_kitchen()
+
+func _on_front_counter_button_pressed() -> void:
+	move_to_front_counter()
