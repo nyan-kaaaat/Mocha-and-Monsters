@@ -35,7 +35,7 @@ func give_customers_order(given_order: Order) -> void:
 		order_instance = order.instantiate()
 		 # spawns order player created
 		order_instance.ingredients = given_order.ingredients
-		order_instance.cup_size = given_order.cup_size
+		order_instance.setCup(given_order.cup_size)
 		order_instance.make_final_drink()
 		
 		order_instance.position = Vector2(602, 520)

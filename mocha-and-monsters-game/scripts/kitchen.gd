@@ -16,7 +16,7 @@ func _process(_delta: float) -> void:
 		remove_from_group("orders")
 		order_instance = null
 
-func spawnCup(cup: int) -> void:
+func spawnCup(cup: String) -> void:
 	if get_tree().get_nodes_in_group("orders").is_empty():
 		spawnOrder()
 		order_instance.setCup(cup)
@@ -73,10 +73,10 @@ func _on_milk_pressed() -> void:
 func _on_cup_size_small_pressed() -> void:
 	# create cup object and change this to reflect the new
 	# object later
-	spawnCup(0)
+	spawnCup("small")
 
 func _on_cup_size_large_pressed() -> void:
-	spawnCup(1)
+	spawnCup("tall")
 
 # manipulates the visibility of the order ticket
 func _on_ticket_order_button_pressed() -> void:

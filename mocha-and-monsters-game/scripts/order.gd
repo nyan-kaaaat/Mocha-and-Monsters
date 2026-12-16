@@ -1,10 +1,5 @@
 class_name Order extends Food
 
-var small = preload("res://assets/kitchen/MnM-small-cup-button.png")
-var tall = preload("res://assets/kitchen/MnM-tall-cup-button.png")
-
-var cup_textures = [small, tall]
-
 func _ready() -> void:
 	name.is_empty()
 
@@ -12,12 +7,12 @@ func ingredients_size() -> int:
 	return ingredients.size()
 
 ## sets the order's desired cup size
-func setCup(cup_list_index: int) -> void:
-	if cup_list_index == 0:
-		cup_size = "small"
+func setCup(cup:String) -> void:
+	cup_size = cup
+	if cup_size == "small":
+		$CupTexture.texture = preload("res://assets/kitchen/MnM-small-cup-button.png")
 	else:
-		cup_size = "tall"
-	$CupTexture.texture = cup_textures[cup_list_index]
+		$CupTexture.texture = preload("res://assets/kitchen/MnM-tall-cup-button.png")
 
 ## adds ingredients to the ingredients list
 func addIngredient(ingredient) -> void:
