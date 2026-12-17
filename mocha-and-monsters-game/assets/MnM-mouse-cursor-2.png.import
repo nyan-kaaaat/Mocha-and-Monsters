@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ca46ccj8e07n3"
-path="res://.godot/imported/index.png-0e9ac845c86f7bb69aa0fc9949b22368.ctex"
+uid="uid://07skfybig17f"
+path="res://.godot/imported/MnM-mouse-cursor-2.png-e4b93961cc421e0d60b1532214a3f3da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://MnM-web-export/index.png"
-dest_files=["res://.godot/imported/index.png-0e9ac845c86f7bb69aa0fc9949b22368.ctex"]
+source_file="res://assets/MnM-mouse-cursor-2.png"
+dest_files=["res://.godot/imported/MnM-mouse-cursor-2.png-e4b93961cc421e0d60b1532214a3f3da.ctex"]
 
 [params]
 
